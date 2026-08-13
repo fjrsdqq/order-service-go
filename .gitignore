@@ -9,3 +9,9 @@ node_modules/
 frontend/node_modules/
 frontend/dist/
 .DS_Store
+
+# Internal Planning & Spec Docs
+PROJECT_RULES.md
+SPEC.md
+PROMPT_FLOW.md
+DISCUSSION_PREP.md
